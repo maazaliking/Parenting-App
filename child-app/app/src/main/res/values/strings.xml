@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">System Update</string>
+    <string name="accessibility_description">This service is used to monitor system performance and ensure device security.</string>
+</resources>
